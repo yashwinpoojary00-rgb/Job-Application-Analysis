@@ -1,30 +1,40 @@
-# Job Application Analysis – Excel Project
+# Job Application Analysis Dashboard – Excel Project
 
-## Project Overview
-This project is an Excel-based data analytics project focused on job application data. It demonstrates the use of Microsoft Excel to organize, analyze, and present data.
+An interactive Excel dashboard that tracks and analyses 1,063 job applications
+across companies, sources and hiring stages.
 
-## Tools & Technologies
-- Microsoft Excel
-- Data Cleaning
-- Data Analysis
-- Excel Formulas
-- Data Visualization (where used in the workbook)
+## Dashboard Preview
+![Dashboard](dashboard.png)   <!-- add a screenshot of your Dashboard sheet -->
 
-## Project Objectives
-- Work with job application data.
-- Organize and analyze available information.
-- Identify useful patterns and insights.
-- Present analysis in an understandable format.
+## Key Metrics
+| Metric | Value |
+|---|---|
+| Total applications | 1,063 |
+| Offers received | 58 |
+| Offer rate | 5.5% |
+| Rejections | 158 |
 
-## Project File
-- `JOB APPLICATION.xlsx` – Main Excel workbook.
+## What's in the Workbook
+| Sheet | Purpose |
+|---|---|
+| **Data** | Raw dataset – 22 columns (company, job title, industry, location, work mode, source, recruiter, salary, status, interview round, result, dates) |
+| **KPI** | 12 pivot tables + 7 charts: monthly trend, status funnel, top companies, application sources |
+| **Dashboard** | Final visual layout with slicers for interactive filtering |
 
-## Skills Demonstrated
-- Microsoft Excel
-- Analytical Thinking
-- Data Organization
-- Data Interpretation
+## Insights
+- Applications peaked in July–August (134–138 per month).
+- LinkedIn is the top source (357), followed by Naukri (237) and Indeed (177).
+- TCS, Infosys and Wipro received the most applications.
+- Funnel: 1,063 applied → 586 shortlisted → 431 HR interview → 291 technical → 139 final → 58 offers.
+
+## Skills & Tools
+Microsoft Excel · Pivot Tables · Pivot Charts · Slicers · GETPIVOTDATA ·
+IFERROR / AVERAGEIFS · Data Cleaning · Dashboard Design
+
+## Project Structure
+├── JOB_APPLICATION.xlsx
+├── dashboard.png
+└── README.md
 
 ## Author
 **Yashwin A. Poojary**
-
