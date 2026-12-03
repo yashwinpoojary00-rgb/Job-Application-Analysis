@@ -37,4 +37,4 @@ IFERROR / AVERAGEIFS · Data Cleaning · Dashboard Design
 └── README.md
 
 ## Author
-**Yashwin A. Poojary**
+**Yashwin A Poojary**
