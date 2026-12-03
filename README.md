@@ -4,7 +4,7 @@ An interactive Excel dashboard that tracks and analyses 1,063 job applications
 across companies, sources and hiring stages.
 
 ## Dashboard Preview
-![Dashboard](dashboard.png)   <!-- add a screenshot of your Dashboard sheet -->
+![Dashboard](dashboard.png.png)  <!-- add a screenshot of your Dashboard sheet -->
 
 ## Key Metrics
 | Metric | Value |
